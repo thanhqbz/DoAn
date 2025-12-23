@@ -1,0 +1,14 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\PickleBallStore-dev",
+    "\\PickleBallStore-dev\\PickleBallStore-dev",
+    "\\PickleBallStore-dev\\PickleBallStore-dev\\WebApplication1",
+    "\\PickleBallStore-dev\\PickleBallStore-dev\\WebApplication1\\Areas",
+    "\\PickleBallStore-dev\\PickleBallStore-dev\\WebApplication1\\Areas\\Identity",
+    "\\PickleBallStore-dev\\PickleBallStore-dev\\WebApplication1\\Areas\\Identity\\Pages",
+    "\\PickleBallStore-dev\\PickleBallStore-dev\\WebApplication1\\Areas\\Identity\\Pages\\Account"
+  ],
+  "SelectedNode": "\\PickleBallStore-dev\\PickleBallStore-dev\\WebApplication1\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+  "PreviewInSolutionExplorer": false
+}
